@@ -1,0 +1,17 @@
+{
+  "name": "codex-token-spend",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,web -c cyan,green \"npm run dev -w @codex-token-spend/server\" \"npm run dev -w @codex-token-spend/web\"",
+    "build": "npm run build -w @codex-token-spend/shared && npm run build -w @codex-token-spend/server && npm run build -w @codex-token-spend/web",
+    "test": "npm run test -w @codex-token-spend/server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

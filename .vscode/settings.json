@@ -1,0 +1,15 @@
+{
+  "window.title": "Codex Token Trace",
+  "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#be185d",
+    "titleBar.activeForeground": "#ffffff",
+
+    "activityBar.background": "#be185d",
+    "activityBar.foreground": "#ffffff",
+    "activityBar.inactiveForeground": "#f9a8d4",
+
+    "statusBar.background": "#be185d",
+    "statusBar.foreground": "#ffffff",
+    "statusBar.debuggingBackground": "#ec4899"
+  }
+}
